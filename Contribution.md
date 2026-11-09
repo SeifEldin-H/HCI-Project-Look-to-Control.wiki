@@ -6,7 +6,7 @@
 
 ## Seif:
 ### Week 1:
-<p>I have created the github repo and had issues trying to import a python library for testing functions that detect blinks, unfortunately it has lead to little progress so we decided to switch to javascript and had better progress with some basic code for opening a camera and importing the mediapipe library.</p>
+<p>I have created the github repo and had issues trying to import a python library for testing functions that detect blinks, unfortunately it has lead to little progress so we decided to switch to javascript and had better progress with some basic code for opening a camera and importing the mediapipe library. contribution from Artemis-Alice is also from me as that is my second account</p>
 
 ## Priyam:
 ### Week 1:
