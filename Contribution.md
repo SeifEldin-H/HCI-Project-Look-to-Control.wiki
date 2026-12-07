@@ -10,7 +10,11 @@
 
 ## Priyam:
 ### Week 1:
-<p>I worked on the research and documentation for the Look to Control project. I explored gaze-based interaction, particularly the Midas Touch problem and how users could select devices using eye tracking without accidentally activating them. I also looked into existing research and technologies such as Jacob's work on eye-gaze interaction, DualGaze and WebGazer. Alongside this, I started organizing the project documentation heavily changing the design file in the repo, made the research and requirements documentation concrete. I also  updated the README file and made it look better describing the project, and worked on the presentation slides, making pseudo ppt for the others to fill in information, editing their input to match overall slides, and presentation script to have an work-through on how to present. 
+<p>I worked on the research and documentation for the Look to Control project. I explored gaze-based interaction, particularly the Midas Touch problem and how users could select devices using eye tracking without accidentally activating them. I also looked into existing research and technologies such as Jacob's work on eye-gaze interaction, DualGaze and WebGazer. Alongside this, I started organizing the project documentation heavily changing the design file in the repo, made the research and requirements documentation concrete. I also  updated the README file and made it look better describing the project, and worked on the presentation slides, making pseudo ppt for the others to fill in information, editing their input to match overall slides, and presentation script to have an work-through on how to present.  
+
+### Week 2:
+<p></p>
+
 
 ## Yuxing:
 ### Week 1:
