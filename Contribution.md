@@ -6,11 +6,11 @@
 
 ## Seif:
 ### Week 1:
-<p>I have created the github repo and had issues trying to import a python library for testing functions that detect blinks, unfortunately it has lead to little progress so we decided to switch to javascript and had better progress with some basic code for opening a camera and importing the mediapipe library. contribution from Artemis-Alice is also from me as that is my second account</p>
+<p>I have created the GitHub repo and had issues trying to import a python library for testing functions that detect blinks, unfortunately it has lead to little progress so we decided to switch to javascript and had better progress with some basic code for opening a camera and importing the mediapipe library. contribution from Artemis-Alice is also from me as that is my second account</p>
 
 ## Priyam:
 ### Week 1:
-<p></p>
+<p>I worked on the research and documentation for the Look to Control project. I explored gaze-based interaction, particularly the Midas Touch problem and how users could select devices using eye tracking without accidentally activating them. I also looked into existing research and technologies such as Jacob's work on eye-gaze interaction, DualGaze and WebGazer. Alongside this, I started organizing the project documentation heavily changing the design file in the repo, made the research and requirements documentation concrete. I also  updated the README file and made it look better describing the project, and worked on the presentation slides, making pseudo ppt for the others to fill in information, editing their input to match overall slides, and presentation script to have an work-through on how to present. 
 
 ## Yuxing:
 ### Week 1:
