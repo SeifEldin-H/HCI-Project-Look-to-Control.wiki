@@ -2,11 +2,11 @@
 
 ## Hamza:
 ### All weeks:
-<p></p>
+<p>I added the voice module for the app so that voice commands can be recognised and tested people for the evaluation.</p>
 
 ## Seif:
 ### All Weeks:
-<p>I have created the GitHub repo and had issues trying to import a python library for testing functions that detect blinks, unfortunately it has lead to little progress so we decided to switch to javascript and had better progress with some basic code for opening a camera and importing the mediapipe library. contribution from Artemis-Alice is also from me as that is my second account.</p>
+<p>I have created the GitHub repo and had issues trying to import a python library for testing functions that detect blinks, unfortunately it has lead to little progress so we decided to switch to javascript and had better progress with some basic code for opening a camera and importing the mediapipe library. contribution from Artemis-Alice is also from me as that is my second account. I also created a Unity room so that displays the actions done on the app. Progress was made on a python script over the weeks for the app and with the help of the design lead, a UI was made and a prototype was closer to being finished. After the python test file was done and the eye tracking and voice recognition was added, the conversion to javascript and html was helped by AI and a prototype was able to be tested around.</p>
 
 ## Priyam:
 ### All Weeks:
